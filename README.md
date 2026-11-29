@@ -1,1 +1,1 @@
-# axion-telemetry-query-service_helm
+# axion-telemetry-query-service

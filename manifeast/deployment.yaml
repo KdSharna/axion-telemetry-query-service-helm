@@ -1,0 +1,23 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: axion-telemetry-query-service
+  namespace: axion
+spec:
+  selector:
+    matchLabels:
+      app: axion-telemetry-query-service
+  template:
+    metadata:
+      labels:
+        app: axion-telemetry-query-service
+    spec:
+      containers:
+      - name: axion-telemetry-query-service
+        image: akscon001.azurecr.io/axion-telemetry:v1
+        ports:
+        - containerPort: 8000
+        env:  
+        - name: DATABASE_URL
+          value:  "postgresql://axion:axion123@postgres:5432/axiondb"

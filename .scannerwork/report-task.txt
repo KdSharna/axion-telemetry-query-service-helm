@@ -1,0 +1,6 @@
+projectKey=axion-telemetry-query-service
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=axion-telemetry-query-service
+ceTaskId=c2f335f4-5402-4ba7-8364-12c1af1cbdf7
+ceTaskUrl=http://localhost:9000/api/ce/task?id=c2f335f4-5402-4ba7-8364-12c1af1cbdf7
