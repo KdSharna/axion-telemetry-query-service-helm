@@ -1,0 +1,19 @@
+
+# apiVersion: networking.k8s.io/v1
+# kind: Ingress
+# metadata: 
+#   name: axion-telemetry-ingress
+#   namespace: 
+# spec: 
+#   ingresClassName: nginx
+#   rules: 
+#   - host: kds14.shop
+#     http: 
+#       paths: 
+#       - path: "/"
+#         pathType: Prefix
+#         backend: 
+#           service: 
+#             name: axion-telemetry-query-service
+#             port: 
+#               number: 8000
